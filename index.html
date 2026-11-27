@@ -272,6 +272,24 @@
 
 
 
+    /* Portfolio PDF Page */
+    .portfolio-section {
+      align-items: stretch;
+      padding: 40px 60px;
+    }
+
+    .portfolio-container {
+      width: 100%;
+      height: 100%;
+    }
+
+    .portfolio-embed {
+      width: 100%;
+      height: 100%;
+      border: none;
+      background-color: #ffffff;
+    }
+
     /* Text Content Views (About, CV) */
     .text-content-wrapper {
       max-width: 680px;
@@ -479,6 +497,10 @@
         display: block;
       }
 
+      .portfolio-embed {
+        height: 70vh;
+      }
+
       /* Mobile horizontal layouts still scroll */
       .horizontal-gallery {
         height: auto;
@@ -585,6 +607,9 @@
             <a href="#cv" class="nav-link" id="link-cv">cv</a>
           </li>
           <li class="nav-item">
+            <a href="#portfolio" class="nav-link" id="link-portfolio">portfolio</a>
+          </li>
+          <li class="nav-item">
             <span class="nav-link" style="cursor: default; opacity: 1;">works</span>
             <ul class="works-submenu">
               <li><a href="#works/timeworks" class="nav-link" id="link-works-timeworks">timeworks</a></li>
@@ -649,6 +674,13 @@
           <div class="about-image-column">
             <img src="About/francisco_pereira_portrait.jpg" alt="Francisco Pereira" class="about-image">
           </div>
+        </div>
+      </section>
+
+      <!-- Portfolio PDF Page -->
+      <section id="page-portfolio" class="page-section portfolio-section">
+        <div class="portfolio-container">
+          <iframe src="Portfolio/FranciscoP_Portfolio_2026.pdf" class="portfolio-embed" title="Portfolio PDF"></iframe>
         </div>
       </section>
 
@@ -1003,6 +1035,7 @@
       let targetSectionId = 'page-home';
       if (hash === '#about') targetSectionId = 'page-about';
       else if (hash === '#cv') targetSectionId = 'page-cv';
+      else if (hash === '#portfolio') targetSectionId = 'page-portfolio';
       else if (hash === '#works/timeworks') targetSectionId = 'page-works-timeworks';
       else if (hash === '#works/on_paper') targetSectionId = 'page-works-on_paper';
       else if (hash === '#works/landscapes') targetSectionId = 'page-works-landscapes';
